@@ -1,40 +1,144 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+# TopSkill - Full-Stack Web Application
 
-## Getting Started
+A comprehensive platform that connects talented professionals with great opportunities. Built with Next.js, TypeScript, and Tailwind CSS.
 
-First, run the development server:
+## 🚀 Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+### Pages and Routes
+- **Landing Page** (`/`) - Product information and navigation
+- **Authentication Pages**:
+  - `/login/recruiter`, `/signup/recruiter` - Recruiter authentication
+  - `/login/talent`, `/signup/talent` - Talent authentication  
+  - `/login/admin`, `/signup/admin` - Admin authentication
+- **Dashboard Pages**:
+  - `/dashboard/recruiter` - Recruiter dashboard with job management
+  - `/dashboard/talent` - Talent dashboard with job search
+  - `/dashboard/admin` - Admin dashboard with system management
+
+### Key Features
+- **Modular Component Architecture** - Reusable layouts and components
+- **Form Validation** - Basic validation for required fields
+- **Responsive Design** - Mobile-friendly interface
+- **Type Safety** - Full TypeScript implementation
+- **User-Specific Sidebars** - Different navigation for each user type
+
+## 🛠️ Technology Stack
+
+- **Framework**: Next.js 15.4.5
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **UI Components**: Custom React components
+- **Routing**: Next.js file-based routing
+
+## 📁 Project Structure
+
+```
+topskill/
+├── components/
+│   ├── layouts/
+│   │   ├── AuthLayout.tsx      # Authentication page layout
+│   │   └── DashboardLayout.tsx  # Dashboard page layout
+│   ├── navigation/
+│   │   └── Sidebar.tsx         # User-specific sidebar navigation
+│   └── forms/
+│       └── AuthForm.tsx        # Reusable authentication form
+├── pages/
+│   ├── index.tsx               # Landing page
+│   ├── login/
+│   │   ├── recruiter.tsx
+│   │   ├── talent.tsx
+│   │   └── admin.tsx
+│   ├── signup/
+│   │   ├── recruiter.tsx
+│   │   ├── talent.tsx
+│   │   └── admin.tsx
+│   └── dashboard/
+│       ├── recruiter.tsx
+│       ├── talent.tsx
+│       └── admin.tsx
+└── styles/
+    └── globals.css             # Global styles with Tailwind
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Getting Started
 
-You can start editing the page by modifying `pages/index.tsx`. The page auto-updates as you edit the file.
+### Prerequisites
+- Node.js 18+ 
+- npm or yarn
 
-[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.ts`.
+### Installation
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
+1. Clone the repository:
+```bash
+git clone <repository-url>
+cd topskill
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+2. Install dependencies:
+```bash
+npm install
+```
 
-## Learn More
+3. Run the development server:
+```bash
+npm run dev
+```
 
-To learn more about Next.js, take a look at the following resources:
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
+### Available Scripts
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run start` - Start production server
+- `npm run lint` - Run ESLint
 
-## Deploy on Vercel
+## 🎯 User Types
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Recruiter
+- Post and manage job listings
+- Review candidate applications
+- Schedule interviews
+- Track hiring analytics
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+### Talent
+- Search and apply for jobs
+- Manage profile and skills
+- Track application status
+- View recommended opportunities
+
+### Admin
+- Manage platform users
+- Monitor system health
+- Generate reports
+- Configure platform settings
+
+## 🔧 Customization
+
+The application is built with a modular approach, making it easy to:
+
+- Add new user types
+- Extend dashboard functionality
+- Customize styling with Tailwind CSS
+- Add new authentication methods
+- Integrate with external APIs
+
+## 📝 Development Notes
+
+- All components use functional components with React Hooks
+- TypeScript provides type safety throughout the application
+- Tailwind CSS ensures consistent styling
+- Next.js file-based routing simplifies navigation
+- Form validation is handled client-side with basic requirements
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Test thoroughly
+5. Submit a pull request
+
+## 📄 License
+
+This project is licensed under the MIT License.
